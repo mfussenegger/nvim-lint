@@ -191,7 +191,7 @@ function M.for_sarif(skeleton)
           local uri = location.physicalLocation.artifactLocation.uri
           local location_bufnr
           -- TODO: Handle uriBaseId
-          if vim.startswith(uri, "file:///") then
+          if vim.startswith(uri, "file:/") then
             location_bufnr = vim.uri_to_bufnr(uri)
           else
             if vim.fs.joinpath then
